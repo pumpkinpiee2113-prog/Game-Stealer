@@ -1,1 +1,0 @@
-﻿loadstring(game:HttpGet("https://raw.githubusercontent.com/pumpkinpiee2113-prog/Razor-Hub/refs/heads/main/Source%20Code"))()
